@@ -1,0 +1,8 @@
+{
+  "name": "Copy of VlogMaster AI",
+  "description": "Create high-performing vlog scripts and outlines using real-time search data from Google. Seamlessly prepare your content for Facebook and other platforms.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
